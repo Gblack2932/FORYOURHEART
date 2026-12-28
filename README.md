@@ -39,6 +39,7 @@ One self-contained HTML file — art, animation, sound, and music embedded. Depl
 
 ## Upgrade log
 Dec 28, 2026 — Ending fix: every ending now shows the winner's cleaned win-screen art with large RUN IT BACK / QUIT TO MENU buttons (previously unreachable on phones).
+Dec 28, 2026 — Music fix: the "For Your Heart" track ("No Ordinary Love") is now embedded in the game file and plays through the game's own audio engine — previously it streamed from a separate file that never  reached the site, so the game ran silent.
 
 **Dec 27, 2026 — Deployed**
 - For Your Heart goes live on GitHub Pages
