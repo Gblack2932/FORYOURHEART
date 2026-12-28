@@ -38,6 +38,7 @@ A recursive adaptation system studies every game you play: your dunks, your thre
 One self-contained HTML file — art, animation, sound, and music embedded. Deployed with GitHub Pages from this repo.
 
 ## Upgrade log
+Dec 28, 2026 — Ending fix: every ending now shows the winner's cleaned win-screen art with large RUN IT BACK / QUIT TO MENU buttons (previously unreachable on phones).
 
 **Dec 27, 2026 — Deployed**
 - For Your Heart goes live on GitHub Pages
