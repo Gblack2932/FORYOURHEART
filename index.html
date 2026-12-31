@@ -1450,7 +1450,8 @@ function stepBall(dt) {
       if (p.fallen > 0 || p.dunking > 0) continue;
       if (b.graceT > 0 && b.grace && p !== b.grace) continue;
       if (b.shooter === p && G.time - b.releasedT < .22) continue;
-      const d = Math.hypot(b.x - p.x, b.y - (p.y - 66));
+      const segY = clamp(b.y, p.y - 120, p.y - 6);
+      const d = Math.hypot(b.x - p.x, b.y - segY);
       if (d < 44) {
         if (b.state === 'shot') { /* rebound */
           if (b.shooter && b.shooter !== p) popup('BOARD!', p.x, p.y - 165, '#fdf3d8', 16);
