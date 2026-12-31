@@ -58,3 +58,4 @@ Dec 28, 2026 — Music fix: the "For Your Heart" track ("No Ordinary Love") is n
 
 ---
 *A Ghetto Geekz game. Just Overtown.*
+Dec 31, 2026 — Loose-ball pickup fix: a dropped ball that settles on the floor can now be picked up by walking to it (pickup reach is measured against the player's whole body, not only the chest). Before, a settled ball sat just outside pickup reach and the game could stall with the ball on the floor.
