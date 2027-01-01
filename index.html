@@ -384,7 +384,7 @@
         <!-- Ending overlay -->
         <div class="overlay hidden" id="endOv" style="background:linear-gradient(180deg, rgba(30,10,4,.18), rgba(30,10,4,.55))">
           <p class="end-score" id="endScore">21 — 17</p>
-          <img class="end-art" id="endArt" src="black-wins-anim.webp" alt="Win screen artwork" />
+          <video class="end-art" id="endArt" src="black-wins-living.mp4" poster="black-wins-anim.webp" autoplay muted loop playsinline aria-label="Win screen artwork"></video>
           <div class="end-btns">
             <button class="tipoff" id="btnRematch">RUN IT BACK</button>
             <button class="ghost-btn" id="btnMenu2">QUIT TO MENU</button>
@@ -1531,8 +1531,8 @@ function gameOver(winner) {
   /* win-screen artwork: whoever took the game gets their art —
      in 1P a loss means the CPU's character won, so their art shows */
   const art = $('endArt');
-  if (winner.char === 'him') { art.src = 'black-wins-anim.webp'; art.alt = 'Black wins — win screen artwork: Black holding the ball on the sunset court, Bee smiling beside him. No matter who wins, they both win.'; }
-  else { art.src = 'bee-wins-anim.webp'; art.alt = 'Bee wins — win screen artwork: Bee holding the ball high on the sunset court, Black applauding. No matter who wins, they both win.'; }
+  if (winner.char === 'him') { art.src = 'black-wins-living.mp4'; art.alt = 'Black wins — win screen artwork: Black holding the ball on the sunset court, Bee smiling beside him. No matter who wins, they both win.'; }
+  else { art.src = 'bee-wins-living.mp4'; art.alt = 'Bee wins — win screen artwork: Bee holding the ball high on the sunset court, Black applauding. No matter who wins, they both win.'; }
   $('endScore').textContent = wn + ' ' + winner.score + ' — ' + loser.score + ' ' + ln;
   $('endLine').innerHTML = wn + ' takes the game.<br /><span class="q">&ldquo;Double or nothing,&rdquo; says ' + ln + '. &ldquo;Deal,&rdquo; says ' + wn + '.</span>';
   const h = Math.round(G.heart);
